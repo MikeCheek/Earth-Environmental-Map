@@ -71,6 +71,7 @@ export default function MapView({ stations, metricsById, metricKey, label, accen
         ]}
         style={{ height: "100%", width: "100%", background: "#0e1f18" }}
         worldCopyJump
+        zoomControl={false}
       >
         <TileLayer
           url="https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png"
